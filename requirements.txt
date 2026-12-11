@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+google-genai
+aisuite
+python-dotenv
+tabulate
